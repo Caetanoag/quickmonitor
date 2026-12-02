@@ -2,11 +2,6 @@
 
 Monitor your system from the CLI.
 
-## Status
-
-The repository currently holds the initial scaffold: a C++17 CLI entry point that prints
-`Hello, world`. System monitoring features are not implemented yet.
-
 ## Requirements
 
 - CMake 3.25 or newer
@@ -60,14 +55,14 @@ cmake -E rm -rf build
 
 ## Project layout
 
-| Path | Purpose |
-|---|---|
-| `src/main.cpp` | CLI entry point |
-| `include/quickmonitor/` | Public headers (currently a placeholder) |
-| `tests/` | Test suite (currently a placeholder) |
-| `CMakeLists.txt` | Target and compiler configuration |
-| `CMakePresets.json` | `debug` and `release` configure/build presets |
-| `LICENSE` | GNU General Public License v3.0 |
+| Path                    | Purpose                                       |
+| ----------------------- | --------------------------------------------- |
+| `src/main.cpp`          | CLI entry point                               |
+| `include/quickmonitor/` | Public headers (currently a placeholder)      |
+| `tests/`                | Test suite (currently a placeholder)          |
+| `CMakeLists.txt`        | Target and compiler configuration             |
+| `CMakePresets.json`     | `debug` and `release` configure/build presets |
+| `LICENSE`               | GNU General Public License v3.0               |
 
 ## Tests
 
